@@ -8,6 +8,7 @@
 
 [![Website](https://img.shields.io/badge/Website-gawe.my.id-2196F3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gawe.my.id)
 [![Instagram](https://img.shields.io/badge/Instagram-@alfamuhammad__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/alfamuhammad__)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Alfatih-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-alfatih-45a5ba262/)
 [![GitHub](https://img.shields.io/badge/GitHub-alfaragatak87-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alfaragatak87)
 
 </div>
@@ -45,7 +46,19 @@ Mahasiswa Informatika di ITB Widya Gama Lumajang yang membangun aplikasi mobile 
   </a>
 </p>
 
-**Alfatih Digital Workspace** *(repo private)*: platform web PHP untuk penyimpanan file, pembuat CV/portofolio, dan direktori talenta.
+- **UniMate**: aplikasi manajemen kuliah all-in-one (jadwal, pelacak IPK, Kanban skripsi, AI scanner). React, Vite, Electron, PWA.
+- **TraceFace**: aplikasi mobile offline untuk pendataan dan pemindaian orang hilang dengan pengenalan wajah. Flutter, Dart, SQLite.
+- **Alfatih Digital Workspace** *(repo private)*: platform web untuk penyimpanan file, pembuat CV/portofolio, dan direktori talenta. PHP, MySQL.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Pengalaman & Sertifikasi
+
+- **PKL Teknik Komputer dan Jaringan**, Global Computer Lumajang (2022): perbaikan jaringan dan WiFi, servis laptop dan printer, instal ulang sistem operasi.
+- **Building RAG Agents with LLMs**, NVIDIA (2026)
+- **Artificial Intelligence**, Bisa.ai Academy (2026)
+- **Course OOP**, **Jaringan Komputer Dasar**, dan **Cyber Security Dasar**, ID-Networkers (2025–2026)
+- **Uji Kompetensi Teknik Komputer dan Jaringan**, SMK Miftahul Islam Kunir (2023)
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
