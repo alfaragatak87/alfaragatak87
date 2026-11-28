@@ -41,14 +41,15 @@ Mahasiswa Informatika di ITB Widya Gama Lumajang yang membangun aplikasi mobile 
   <a href="https://github.com/alfaragatak87/UniMate">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=alfaragatak87&repo=UniMate&theme=tokyonight&hide_border=true" alt="UniMate" width="48%" />
   </a>
-  <a href="https://github.com/alfaragatak87/traceface">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=alfaragatak87&repo=traceface&theme=tokyonight&hide_border=true" alt="TraceFace" width="48%" />
+  <a href="https://github.com/alfaragatak87/upzisnu_laravel">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=alfaragatak87&repo=upzisnu_laravel&theme=tokyonight&hide_border=true" alt="UPZISNU Pandanwangi" width="48%" />
   </a>
 </p>
 
 - **UniMate**: aplikasi manajemen kuliah all-in-one (jadwal, pelacak IPK, Kanban skripsi, AI scanner). React, Vite, Electron, PWA.
-- **TraceFace**: aplikasi mobile offline untuk pendataan dan pemindaian orang hilang dengan pengenalan wajah. Flutter, Dart, SQLite.
+- **UPZISNU Pandanwangi**: website lembaga zakat dengan program, berita, donasi, dan manajemen G-Koin per dusun. Laravel, Tailwind, MySQL.
 - **Alfatih Digital Workspace** *(repo private)*: platform web untuk penyimpanan file, pembuat CV/portofolio, dan direktori talenta. PHP, MySQL.
+- **TraceFace**: aplikasi mobile offline untuk pendataan dan pemindaian orang hilang dengan pengenalan wajah. Flutter, Dart, SQLite.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -59,6 +60,20 @@ Mahasiswa Informatika di ITB Widya Gama Lumajang yang membangun aplikasi mobile 
 - **Artificial Intelligence**, Bisa.ai Academy (2026)
 - **Course OOP**, **Jaringan Komputer Dasar**, dan **Cyber Security Dasar**, ID-Networkers (2025–2026)
 - **Uji Kompetensi Teknik Komputer dan Jaringan**, SMK Miftahul Islam Kunir (2023)
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Aktivitas Terbaru
+
+<!--START:aktivitas-->
+- **[UniMate](https://github.com/alfaragatak87/UniMate)** · JavaScript · 13 hari lalu: _docs: add CLAUDE.md with project overview and maintenance guide_
+- **[belajar_web_html_css_js](https://github.com/alfaragatak87/belajar_web_html_css_js)** · HTML · 14 Jul 2026: _Update index.html_
+- **[uas-anfis-kecerdasan-buatan](https://github.com/alfaragatak87/uas-anfis-kecerdasan-buatan)** · HTML · 11 Jul 2026: _feat: add ANFIS presentation - Muhammad Alfatih_
+- **[TodoApp](https://github.com/alfaragatak87/TodoApp)** · Java · 7 Jul 2026: _docs: Perbaiki urutan nomor baris agar sesuai dengan kode TodoApp.java saat ini_
+- **[traceface](https://github.com/alfaragatak87/traceface)** · Dart · 18 Jun 2026: _Update tema\_aplikasi.dart_
+<!--END:aktivitas-->
+
+<sub>Bagian ini diperbarui otomatis tiap 3 jam oleh GitHub Actions.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
