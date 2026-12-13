@@ -66,8 +66,8 @@ Mahasiswa Informatika di ITB Widya Gama Lumajang yang membangun aplikasi mobile 
 ## Aktivitas Terbaru
 
 <!--START:aktivitas-->
-- **[android-root-playbook](https://github.com/alfaragatak87/android-root-playbook)** · Python · 14 jam lalu: _docs: playbook troubleshooting HP Android root (Play Integrity 3/3, KernelSU, mo_
-- **[UniMate](https://github.com/alfaragatak87/UniMate)** · JavaScript · 1 hari lalu: _feat(scanner): sembunyikan pilihan Gemini Online di Web/PWA_
+- **[android-root-playbook](https://github.com/alfaragatak87/android-root-playbook)** · Python · 1 hari lalu: _docs: playbook troubleshooting HP Android root (Play Integrity 3/3, KernelSU, mo_
+- **[UniMate](https://github.com/alfaragatak87/UniMate)** · JavaScript · 2 hari lalu: _feat(scanner): sembunyikan pilihan Gemini Online di Web/PWA_
 - **[belajar_web_html_css_js](https://github.com/alfaragatak87/belajar_web_html_css_js)** · HTML · 14 Jul 2026: _Update index.html_
 - **[uas-anfis-kecerdasan-buatan](https://github.com/alfaragatak87/uas-anfis-kecerdasan-buatan)** · HTML · 11 Jul 2026: _feat: add ANFIS presentation - Muhammad Alfatih_
 - **[TodoApp](https://github.com/alfaragatak87/TodoApp)** · Java · 7 Jul 2026: _docs: Perbaiki urutan nomor baris agar sesuai dengan kode TodoApp.java saat ini_
