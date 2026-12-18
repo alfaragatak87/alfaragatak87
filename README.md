@@ -66,8 +66,8 @@ Mahasiswa Informatika di ITB Widya Gama Lumajang yang membangun aplikasi mobile 
 ## Aktivitas Terbaru
 
 <!--START:aktivitas-->
-- **[paradise-driver-loader](https://github.com/alfaragatak87/paradise-driver-loader)** · Kotlin · 1 jam lalu: _release: v1.9 - kunci rilis, modul memasang ulang app lama bertanda tangan debug_
-- **[android-root-playbook](https://github.com/alfaragatak87/android-root-playbook)** · Python · 5 hari lalu: _docs: playbook troubleshooting HP Android root (Play Integrity 3/3, KernelSU, mo_
+- **[paradise-driver-loader](https://github.com/alfaragatak87/paradise-driver-loader)** · Kotlin · 7 jam lalu: _feat: v2.1 - tetap aktif di latar (foreground service + sinkron 30 detik + nyala_
+- **[android-root-playbook](https://github.com/alfaragatak87/android-root-playbook)** · Python · 6 hari lalu: _docs: playbook troubleshooting HP Android root (Play Integrity 3/3, KernelSU, mo_
 - **[UniMate](https://github.com/alfaragatak87/UniMate)** · JavaScript · 7 hari lalu: _feat(scanner): sembunyikan pilihan Gemini Online di Web/PWA_
 - **[belajar_web_html_css_js](https://github.com/alfaragatak87/belajar_web_html_css_js)** · HTML · 14 Jul 2026: _Update index.html_
 - **[uas-anfis-kecerdasan-buatan](https://github.com/alfaragatak87/uas-anfis-kecerdasan-buatan)** · HTML · 11 Jul 2026: _feat: add ANFIS presentation - Muhammad Alfatih_
