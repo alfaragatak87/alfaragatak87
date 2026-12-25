@@ -66,9 +66,9 @@ Mahasiswa Informatika di ITB Widya Gama Lumajang yang membangun aplikasi mobile 
 ## Aktivitas Terbaru
 
 <!--START:aktivitas-->
-- **[ruang-judul](https://github.com/alfaragatak87/ruang-judul)** · HTML · 2 hari lalu: _docs: tambah lisensi MIT_
+- **[ruang-judul](https://github.com/alfaragatak87/ruang-judul)** · HTML · 3 hari lalu: _docs: tambah lisensi MIT_
 - **[paradise-driver-loader](https://github.com/alfaragatak87/paradise-driver-loader)** · Kotlin · 7 hari lalu: _feat: v2.1 - tetap aktif di latar (foreground service + sinkron 30 detik + nyala_
-- **[android-root-playbook](https://github.com/alfaragatak87/android-root-playbook)** · Python · 12 hari lalu: _docs: playbook troubleshooting HP Android root (Play Integrity 3/3, KernelSU, mo_
+- **[android-root-playbook](https://github.com/alfaragatak87/android-root-playbook)** · Python · 13 hari lalu: _docs: playbook troubleshooting HP Android root (Play Integrity 3/3, KernelSU, mo_
 - **[UniMate](https://github.com/alfaragatak87/UniMate)** · JavaScript · 14 hari lalu: _feat(scanner): sembunyikan pilihan Gemini Online di Web/PWA_
 - **[belajar_web_html_css_js](https://github.com/alfaragatak87/belajar_web_html_css_js)** · HTML · 14 Jul 2026: _Update index.html_
 <!--END:aktivitas-->
